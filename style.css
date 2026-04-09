@@ -1,0 +1,94 @@
+header{
+    background-color: rgb(34, 26, 26);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+nav a{
+color: white;
+text-decoration: none;
+font-size: 18px;
+margin: 0px 20px;
+}
+nav a:hover{
+    color: rgb(174, 255, 0);
+}
+img{
+    height: auto;
+    width: 250px;
+    border-radius: 20px;
+    margin: 10px;
+    border: 3px solid rgb(0, 34, 229)
+}
+button{
+    background-color:rgb(209, 255, 240);
+    border: 2px solid black;
+    font-size:medium;
+    padding: 5px;
+    margin-left: 20px;
+    border-radius: 3px;
+}
+footer{
+    background-color: rgb(34, 26, 26);
+    color: rgb(255, 255, 255);
+
+    text-align: center;
+    padding: 7px;
+    margin-top:50px ;
+    border-radius: 5px;
+}
+.hehehehe{
+    background-color: antiquewhite;
+border: 1px solid peachpuff;
+color: black;
+padding:40px;
+margin: 30px;
+border-radius: 15px;
+}
+.hohoho{
+        background-color:rgb(255, 175, 175);
+border: 1px solid rgb(152, 71, 0);
+color: rgb(0, 0, 0);
+padding:40px;
+margin: 30px;
+border-radius: 15px;
+}
+.humhum{
+background-color: rgb(178, 183, 239);
+border: 1px solid rgb(179, 0, 255);
+color: rgb(0, 0, 0);
+padding:40px;
+margin: 30px;
+border-radius: 15px;
+}
+textarea{
+border: 2px solid black;
+padding: 5px;
+color: black;
+padding-left: 15px;
+margin: 5px;
+border-radius: 3px;
+width: 95%;
+}
+input{
+    border: 2px solid black;
+padding: 5px;
+color: black;
+padding-left: 15px;
+margin: 5px;
+border-radius: 3px;
+width: 95%;
+height: 30px;
+}
+.contactbutton{
+padding: 5px;
+margin: 5px;
+background-color:rgb(0, 60, 255);
+color: white;
+
+}
+.contactbutton:hover{
+    background-color:rgb(83, 3, 255);
+}
